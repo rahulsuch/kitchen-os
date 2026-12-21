@@ -45,7 +45,7 @@ const Unauthorized = () => {
         {/* Footer Detail */}
         <div className="mt-8 pt-6 border-t border-slate-50">
           <p className="text-[10px] text-slate-400 uppercase tracking-widest font-bold">
-            ComplianceOS Security Protocol v1.0
+            KitchenOS Security Protocol v1.0
           </p>
         </div>
       </div>

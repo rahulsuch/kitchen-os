@@ -8,7 +8,7 @@ import {
   PhoneCall,
   UserCheck,
   Save,
-  CheckCircle2,
+  Check,
   X,
   RefreshCw,
 } from "lucide-react";
@@ -377,13 +377,13 @@ const OrganizationSettings = () => {
                           <p className="text-xs mt-0.5 opacity-80">{opt.desc}</p>
                         </div>
                         <div
-                          className={`w-4 h-4 rounded-full flex items-center justify-center mt-0.5 ${
+                          className={`w-5 h-5 rounded-full flex items-center justify-center mt-0.5 flex-shrink-0 transition-all duration-150 ${
                             isChecked
-                              ? "bg-white text-[var(--color-primary)]"
-                              : "border border-[var(--color-border)] bg-[var(--color-surface)]"
+                              ? "bg-white shadow-sm"
+                              : "border-2 border-white/40"
                           }`}
                         >
-                          {isChecked && <CheckCircle2 size={12} />}
+                          {isChecked && <Check size={12} strokeWidth={3} className="text-[var(--color-primary)]" />}
                         </div>
                       </div>
                     </div>

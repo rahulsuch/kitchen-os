@@ -8,7 +8,7 @@ const Footer = () => {
     <div className="flex flex-col md:flex-row items-center justify-between px-8 py-2 text-xs text-[var(--color-text-muted)] font-medium bg-[var(--color-surface)]">
       {/* Left: App Info */}
       <div className="flex items-center gap-4">
-        <p>&copy; {currentYear} ComplianceOS India</p>
+        <p>&copy; {currentYear} KitchenOS India</p>
         <span className="text-[var(--color-border-subtle)]">|</span>
         <div className="flex items-center gap-1.5">
           <Globe size={14} className="text-[var(--color-primary)]" />

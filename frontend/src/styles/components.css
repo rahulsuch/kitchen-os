@@ -199,6 +199,9 @@
   color: #ffffff;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
 }
+.selectable-card-active:hover {
+  background-color: var(--color-primary-hover);
+}
 .selectable-card-active * {
   color: #ffffff !important;
 }

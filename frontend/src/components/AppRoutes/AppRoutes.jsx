@@ -22,6 +22,7 @@ import StaffDashboard from "../StaffDashboard/StaffDashboard";
 import Incidents from "../Incidents/Incidents";
 import ManifestDashboard from "../ManifestDashboard/ManifestDashboard";
 import OrganizationSettings from "../OrganizationSettings/OrganizationSettings";
+import BranchManagement from "../BranchManagement/BranchManagement";
 import UserProfile from "../UserProfile/UserProfile";
 
 function AppRoutes() {
@@ -64,6 +65,16 @@ function AppRoutes() {
           element={
             <AuthRoutes>
               <OrganizationSettings />
+            </AuthRoutes>
+          }
+        />
+
+        {/* BRANCH MANAGEMENT: Location & FSSAI management */}
+        <Route
+          path="/branches"
+          element={
+            <AuthRoutes>
+              <BranchManagement />
             </AuthRoutes>
           }
         />

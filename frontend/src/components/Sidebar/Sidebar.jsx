@@ -2,13 +2,14 @@ import React from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { 
-  LayoutDashboard, ClipboardCheck, ShieldCheck, 
+  LayoutDashboard, ClipboardCheck, ChefHat, 
   FileText, Users, AlertCircle, LogOut, ChevronRight, ShieldUser,
-  Building2, User 
+  Building2, User, GitBranch
 } from 'lucide-react';
 import { logoutAction } from '../../store/actions/authActions';
 import { PERMISSIONS } from '../../../../shared/constants/Permissions';
 import PermissionGuard from '../Guard/PermissionGuard';
+
 
 const Sidebar = ({ isExpanded }) => {
   const dispatch = useDispatch();
@@ -20,8 +21,9 @@ const Sidebar = ({ isExpanded }) => {
   // PATHS UPDATED TO MATCH APPROUTES EXACTLY
   const menuItems = [
     { icon: LayoutDashboard, label: 'Dashboard', path: '/', permission: PERMISSIONS.VIEW_DASHBOARD },
+    { icon: GitBranch, label: 'Branch Offices', path: '/branches', permission: PERMISSIONS.VIEW_DASHBOARD },
     { icon: ClipboardCheck, label: 'Daily Logs', path: '/logs', permission: PERMISSIONS.VIEW_LOGS },
-    { icon: ShieldCheck, label: 'FOSCOS Vault', path: '/foscos', permission: PERMISSIONS.MANAGE_FOSCOS },
+    { icon: ChefHat, label: 'FOSCOS Vault', path: '/foscos', permission: PERMISSIONS.MANAGE_FOSCOS },
     { icon: FileText, label: 'Certificates', path: '/certificates', permission: PERMISSIONS.VIEW_CERTIFICATES },
     { icon: Users, label: 'Staff & FoSTaC', path: '/staff', permission: PERMISSIONS.MANAGE_STAFF },
     { icon: AlertCircle, label: 'Incidents', path: '/incidents', permission: PERMISSIONS.REPORT_INCIDENTS },
@@ -39,12 +41,12 @@ const Sidebar = ({ isExpanded }) => {
       {/* 1. BRANDING SECTION */}
       <div className="flex items-center h-20 px-5 mb-2 border-b border-[var(--color-border-subtle)]">
         <div className="w-9 h-9 bg-[var(--color-primary)] rounded-xl flex items-center justify-center flex-shrink-0 text-white shadow-sm">
-          <ShieldCheck size={20} />
+          <ChefHat size={20} />
         </div>
         {isExpanded && (
           <div className="ml-3 overflow-hidden">
             <h1 className="font-bold text-[var(--color-text-main)] text-base leading-tight">
-              Compliance<span className="text-[var(--color-primary)]">OS</span>
+              Kitchen<span className="text-[var(--color-primary)]">OS</span>
             </h1>
             <p className="text-[10px] text-[var(--color-text-muted)] font-semibold tracking-wider uppercase">Kitchen Operations</p>
           </div>

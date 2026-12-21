@@ -7,6 +7,7 @@ import authRoutes from "./routes/authRoutes.js";
 import organizationRoutes from "./routes/organizationRoutes.js";
 import feedDataRoutes from "./routes/feedDataRoutes.js";
 import userRoutes from "./routes/userRoutes.js";
+import branchRoutes from "./routes/branchRoutes.js";
 import { errorHandler } from '../middleware/errorMiddleware.js';
 
 const app = express();
@@ -68,6 +69,7 @@ app.use("/api/v1/auth", authRoutes);
 app.use("/api/v1/organizations", organizationRoutes);
 app.use("/api/v1/feedData", feedDataRoutes);
 app.use("/api/v1/users", userRoutes);
+app.use("/api/v1/branches", branchRoutes);
 
 // 5. Error Handling Middleware (MUST BE LAST)
 app.use(errorHandler);
